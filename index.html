@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 1. Struktur HTML: title -->
+    <title>Biodata Diri - Novelin Alisya</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fb;
+            color: #2b2d42;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #4a69bd, #6a89cc);
+            color: #ffffff;
+            text-align: center;
+            padding: 32px 20px;
+        }
+        header p {
+            margin: 6px 0 0;
+            font-size: 15px;
+        }
+        nav {
+            background-color: #2b2d42;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 14px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        nav a:hover {
+            color: #82ccdd;
+        }
+        .wrap {
+            max-width: 860px;
+            margin: 24px auto;
+            background: #ffffff;
+            padding: 28px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+        }
+        section {
+            margin-bottom: 36px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #eceff4;
+        }
+        h2 {
+            color: #4a69bd;
+            border-left: 4px solid #4a69bd;
+            padding-left: 10px;
+            margin-top: 0;
+        }
+        h3 {
+            color: #2b2d42;
+            margin-bottom: 8px;
+        }
+        .biodata-atas {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .biodata-atas img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #6a89cc;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+        th, td {
+            border: 1px solid #dfe4ea;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        th {
+            background-color: #4a69bd;
+            color: #ffffff;
+            width: 30%;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fc;
+        }
+        .media-box {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .media-card {
+            flex: 1;
+            min-width: 260px;
+            background-color: #f8f9fc;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #e6ebf2;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        input, select, textarea {
+            padding: 10px;
+            border: 1px solid #ced6e0;
+            border-radius: 6px;
+            font-size: 14px;
+            font-family: inherit;
+        }
+        button {
+            margin-top: 6px;
+            padding: 12px;
+            background-color: #4a69bd;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3c559c;
+        }
+        footer {
+            background-color: #2b2d42;
+            color: #ffffff;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 5. Komentar: Bagian Header Utama -->
+    <header>
+        <!-- 2. Heading: h1 -->
+        <h1>Biodata Diri</h1>
+        <p>Kenalan lebih dekat dengan <b>Novelin Alisya Putri</b> (<strong>Velin</strong>)</p>
+    </header>
+
+    <!-- 6. Link: Navigasi antar bagian -->
+    <nav>
+        <a href="#identitas">Identitas</a>
+        <a href="#hobi-rutinitas">Hobi & Rutinitas</a>
+        <a href="#media">Video & Audio</a>
+        <a href="#sapa">Buku Tamu</a>
+    </nav>
+
+    <div class="wrap">
+
+        <!-- BAGIAN IDENTITAS & RINGKASAN DIRI -->
+        <section id="identitas">
+            <!-- 2. Heading: h2 -->
+            <h2>Identitas & Tentang Saya</h2>
+            <div class="biodata-atas">
+                <!-- 7. Gambar: img -->
+                <img src="gambar/foto-profil.jpeg" alt="Foto Biodata Novelin Alisya Putri">
+                <div>
+                    <!-- 3. Paragraf (p) & 4. Formatting Teks (b, strong, i, em, u, mark) -->
+                    <p>
+                        Halo! Nama lengkap saya <b>Novelin Alisya Putri</b> dan teman-teman biasa memanggil saya <strong>Velin</strong>. 
+                        Saya bersekolah di  SMK Negeri 8 Semarang jurusan <i>Teknik Jaringan Komputer dan Telekomunikasi (TJKT)</i>.
+                    </p>
+                    <p>
+                        Saya suka belajar hal baru di bidang <mark>jaringan & web dasar</mark>, serta senang mengabadikan momen santai lewat foto dan musik. Saya juga suka 
+                        bermain <mark style="background-color: pink;">Mobile Legends.</mark> Moto hidup saya: <u>Belajar pelan-pelan, yang penting konsisten dan paham</u>—<em>bukan sekadar buru-buru selesai</em>.
+                    </p>
+                    <p>
+                        Tautan sosial/profil: <a href="https://www.instagram.com/n_ov3lin/?utm_source=ig_web_button_share_sheet" target="_blank" style="color: blue;">Instagram</a> | 
+                        <a href="https://open.spotify.com/user/314vksoabfyoj76rc322qc64ajee?si=0181dfdb0faf400c" target="_blank" style="color: deeppink;">Spotify</a>
+                    </p>
+                </div>
+            </div>
+
+            <h3 style="color: deeppink;">Data Diri Lengkap</h3>
+            <!-- 9. Tabel: table, tr, th, td -->
+            <table>
+                <tr>
+                    <th>Nama Lengkap</th>
+                    <td>Novelin Alisya Putri</td>
+                </tr>
+                <tr>
+                    <th>Nama Panggilan</th>
+                    <td>Velin</td>
+                </tr>
+                <tr>
+                    <th>Status / Kelas</th>
+                    <td>Siswi XI TJKT</td>
+                </tr>
+                <tr>
+                    <th>Kota</th>
+                    <td>Semarang, Jawa Tengah</td>
+                </tr>
+                <tr>
+                    <th>Cita-cita / Minat</th>
+                    <td>Teknologi Jaringan, Pengembangan Web, & Kreatif Digital</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- BAGIAN HOBI & RUTINITAS -->
+        <section id="hobi-rutinitas">
+            <h2>Hobi & Rutinitas</h2>
+
+            <!-- 2. Heading: h3 -->
+            <h3 style="color: deeppink;">Hobi</h3>
+            <!-- 8. List: ul dan li -->
+            <ul>
+                <li>Mendengarkan musik R&amp;B, soul, dan pop saat santai</li>
+                <li>Foto foto</li>
+                <li>Bermain Game</li>
+                <li>Membaca webtoon di waktu luang</li>
+            </ul>
+
+            <h3 style="color: deeppink;">Rutinitas Hari Aktif</h3>
+            <!-- 8. List: ol dan li -->
+            <ol>
+                <li>Persiapan pagi dan berangkat sekolah</li>
+                <li>Mengikuti pelajaran dan praktik di kelas</li>
+                <li>Istirahat, makan siang, dan pulang sekolah</li>
+                <li>Mengerjakan tugas sekolah dan beristirahat malam</li>
+            </ol>
+        </section>
+
+        <!-- BAGIAN VIDEO & AUDIO -->
+        <section id="media">
+            <h2>Cuplikan Video & Musik Favorit</h2>
+            <p>Video dan Musik yang saya sukai akhir-akhir ini:</p>
+
+            <div class="media-box">
+                <div class="media-card">
+                    <h3 style="color: deeppink;">Video</h3>
+                    <!-- 11. Video: video dan source -->
+                    <video width="100%" controls>
+                        <source src="video/video.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung elemen video.
+                    </video>
+                </div>
+
+                <div class="media-card">
+                    <h3 style="color: deeppink;">Musik Favorit</h3>
+                    <!-- 12. Audio: audio dan source -->
+                    <audio controls style="width: 100%;">
+                        <source src="audio/musik.aac" type="audio/mpeg">
+                        Browser Anda tidak mendukung elemen audio.
+                    </audio>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN FORMULIR BUKU TAMU -->
+        <section id="sapa">
+            <h2>Kirim Pesan / Sapaan</h2>
+            <p>Silakan tinggalkan nama dan pesan singkat jika ingin berkenalan:</p>
+
+            <!-- 10. Formulir: form, input, select, textarea, button -->
+            <form action="https://formspree.io/f/mjywdoyn" method="post">
+                <label for="nama_pengirim">Nama Anda:</label>
+                <input type="text" id="nama_pengirim" name="nama_pengirim" placeholder="Tulis nama kamu..." required>
+
+                <label for="hubungan">Hubungan / Status:</label>
+                <select id="hubungan" name="hubungan">
+                    <option value="teman_sekolah">Teman Sekolah</option>
+                    <option value="teman_mabar">Teman Mabar</option>
+                    <option value="teman_dekat">Teman dekat</option>
+                    <option value="keluarga">Keluarga / Kerabat</option>
+                    <option value="lainnya">Lainnya</option>
+                </select>
+
+                <label for="pesan_sapaan">Pesan:</label>
+                <textarea id="pesan_sapaan" name="pesan_sapaan" rows="3" placeholder="Tulis sapaan atau pesanmu di sini..."></textarea>
+
+                <button type="submit">Kirim Sapaan</button>
+            </form>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Biodata Novelin Alisya — Praktikum HTML</p>
+    </footer>
+
+</body>
+</html>
