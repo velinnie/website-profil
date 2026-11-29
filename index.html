@@ -5,18 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- 1. Struktur HTML: title -->
     <title>Biodata Diri - Novelin Alisya</title>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:ital,wght@0,700;1,600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f5f7fb;
-            color: #2b2d42;
+            background-color: #fff0f5;
+            color: #3d2c35;
             margin: 0;
             padding: 0;
             line-height: 1.6;
         }
+        header h1 {
+        font-family: 'Pacifico', cursive;
+        font-size: 42px;
+        font-weight: 400;
+        margin: 0;
+        letter-spacing: 1px;
+        }
         header {
-            background: linear-gradient(135deg, #4a69bd, #6a89cc);
+            background: linear-gradient(135deg, #e84393, #fd79a8);
             color: #ffffff;
             text-align: center;
             padding: 32px 20px;
@@ -26,7 +35,7 @@
             font-size: 15px;
         }
         nav {
-            background-color: #2b2d42;
+            background-color: #880e4f;
             padding: 12px;
             text-align: center;
             position: sticky;
@@ -40,7 +49,7 @@
             font-size: 14px;
         }
         nav a:hover {
-            color: #82ccdd;
+            color: #ffc1e3;
         }
         .wrap {
             max-width: 860px;
@@ -48,21 +57,21 @@
             background: #ffffff;
             padding: 28px;
             border-radius: 12px;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+            box-shadow: 0 4px 14px rgba(232, 67, 147, 0.08);
         }
         section {
             margin-bottom: 36px;
             padding-bottom: 24px;
-            border-bottom: 1px solid #eceff4;
+            border-bottom: 1px solid #fce4ec;
         }
         h2 {
-            color: #4a69bd;
-            border-left: 4px solid #4a69bd;
+            color: #d63384;
+            border-left: 4px solid #d63384;
             padding-left: 10px;
             margin-top: 0;
         }
         h3 {
-            color: #2b2d42;
+            color: #880e4f;
             margin-bottom: 8px;
         }
         .biodata-atas {
@@ -76,7 +85,7 @@
             height: 150px;
             object-fit: cover;
             border-radius: 50%;
-            border: 4px solid #6a89cc;
+            border: 4px solid #f78fb3;
         }
         table {
             width: 100%;
@@ -84,17 +93,17 @@
             margin-top: 12px;
         }
         th, td {
-            border: 1px solid #dfe4ea;
+            border: 1px solid #f8bbd0;
             padding: 10px 14px;
             text-align: left;
         }
         th {
-            background-color: #4a69bd;
+            background-color: #e84393;
             color: #ffffff;
             width: 30%;
         }
         tr:nth-child(even) {
-            background-color: #f8f9fc;
+            background-color: #fff5f8;
         }
         .media-box {
             display: flex;
@@ -104,10 +113,10 @@
         .media-card {
             flex: 1;
             min-width: 260px;
-            background-color: #f8f9fc;
+            background-color: #fff5f8;
             padding: 15px;
             border-radius: 8px;
-            border: 1px solid #e6ebf2;
+            border: 1px solid #f8bbd0;
         }
         form {
             display: flex;
@@ -116,7 +125,7 @@
         }
         input, select, textarea {
             padding: 10px;
-            border: 1px solid #ced6e0;
+            border: 1px solid #f48fb1;
             border-radius: 6px;
             font-size: 14px;
             font-family: inherit;
@@ -124,7 +133,7 @@
         button {
             margin-top: 6px;
             padding: 12px;
-            background-color: #4a69bd;
+            background-color: #e84393;
             color: #ffffff;
             border: none;
             border-radius: 6px;
@@ -133,10 +142,10 @@
             cursor: pointer;
         }
         button:hover {
-            background-color: #3c559c;
+            background-color: #c2185b;
         }
         footer {
-            background-color: #2b2d42;
+            background-color: #880e4f;
             color: #ffffff;
             text-align: center;
             padding: 18px;
@@ -178,10 +187,10 @@
                     </p>
                     <p>
                         Saya suka belajar hal baru di bidang <mark>jaringan & web dasar</mark>, serta senang mengabadikan momen santai lewat foto dan musik. Saya juga suka 
-                        bermain <mark style="background-color: pink;">Mobile Legends.</mark> Moto hidup saya: <u><em>Stay true your self</em></u>.
+                        bermain <mark style="background-color: pink;">Mobile Legends.</mark> Moto hidup saya: <u><em>Stay true to yourself</em></u>.
                     </p>
                     <p>
-                        Tautan sosial/profil: <a href="https://www.instagram.com/n_ov3lin/?utm_source=ig_web_button_share_sheet" target="_blank" style="color: blue;">Instagram</a> | 
+                        Tautan sosial/profil: <a href="https://www.instagram.com/n_ov3lin/?utm_source=ig_web_button_share_sheet" target="_blank" style="color: deeppink;">Instagram</a> | 
                         <a href="https://open.spotify.com/user/314vksoabfyoj76rc322qc64ajee?si=0181dfdb0faf400c" target="_blank" style="color: deeppink;">Spotify</a>
                     </p>
                 </div>
@@ -199,16 +208,18 @@
                     <td>Velin</td>
                 </tr>
                 <tr>
-                    <th>Status / Kelas</th>
-                    <td>Siswi XI TJKT</td>
+                    <th>Kelas</th>
+                    <td>XI TJKT</td>
                 </tr>
                 <tr>
                     <th>Kota</th>
                     <td>Semarang, Jawa Tengah</td>
                 </tr>
                 <tr>
-                    <th>Cita-cita / Minat</th>
-                    <td>Teknologi Jaringan, Pengembangan Web, & Kreatif Digital</td>
+                    <th>Cita-cita</th>
+                    <td>Menjadi orang kaya yang memiliki banyak uang (amin), memiliki sawah dan tanah, memiliki peternakan sapi.
+                        Jalan jalan ke Swiss, Prancis, Jepang, Korea, dll.
+                    </td>
                 </tr>
             </table>
         </section>
@@ -221,10 +232,10 @@
             <h3 style="color: deeppink;">Hobi</h3>
             <!-- 8. List: ul dan li -->
             <ul>
-                <li>Mendengarkan musik R&amp;B, soul, dan pop saat santai</li>
-                <li>Foto foto</li>
+                <li>Mendengarkan musik R&amp;B, dan pop saat santai</li>
+                <li>Makan</li>
                 <li>Bermain Game</li>
-                <li>Membaca webtoon di waktu luang</li>
+                <li>Membaca webtoon dan menonton film di waktu luang</li>
             </ul>
 
             <h3 style="color: deeppink;">Rutinitas Hari Aktif</h3>
